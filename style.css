@@ -1,0 +1,144 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff;
+    font-family: sans-serif;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+button{
+    cursor: pointer;
+}
+.container {
+    margin: 0 auto;
+    padding: 0 40px;
+    max-width: 1500px;
+}
+
+
+/* header section */
+.header {
+    margin-top: 50px;
+}
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__reight {
+}
+.header__img {
+}
+.header__left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+.header__list {
+}
+.header__item {
+}
+.header__input {
+    position: relative;
+    padding: 3px 3px 3px 25px;
+    width: 250px;
+    height: 35px;
+    border: 2px solid silver;
+    border-radius: 6px;
+}
+.header__input:hover{
+    border: 2px solid wheat;
+}
+.header__search {
+    position: absolute;
+    right: 373px;
+    top: 57px;
+    width: 18px;
+}
+.header__img2 {
+}
+.header__img3 {
+}
+
+/* hero section */
+.hero {
+   margin-top: 20px;
+}
+.hero__wrapper {
+    background-color: #FF7A00;
+    padding: 3px;
+}
+.hero__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    font-size: 23px;
+}
+.hero__item {
+    text-align: center;
+}
+.hero__text {
+    color: white;
+}
+.hero__text2 {
+    font-size: 50px;
+    margin-top: -31px;
+    color: white;
+}
+
+/* card section */
+.card {
+    margin-top: 40px;
+}
+.card__wrapper {
+}
+.card__list {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+.card__item {
+}
+.card__img {
+}
+.box {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.reight2 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.card__title {
+    font-size: 15px;
+}
+.card__text {
+    color: silver;
+}
+.left2 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.card__praic {
+}
+.box2 {
+    display: flex;
+    justify-content: space-between;
+}
+.btn {
+    background-color: transparent;
+    border: none;
+}
